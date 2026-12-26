@@ -41,7 +41,7 @@
     "lint-staged": "^16",
     "@storybook/react-vite": "10.6.11",
     "storybook": "10.6.11",
-    "vite": "^7.3",
+    "vite": "^8.4",
     "@vitejs/plugin-react": "^5",
     "zod": "^4.3",
     "react": "19.2.4",
