@@ -10,7 +10,7 @@
     "react": "19.2.4",
     "react-dom": "19.2.4",
     "@kiln/messages": "workspace:*",
-    "lucide-react": "^0.577.0",
+    "lucide-react": "^1.96.0",
     "@fontsource-variable/dm-sans": "^5",
     "@fontsource-variable/vazirmatn": "^5",
     "@fontsource/dm-serif-display": "^5"
