@@ -1,0 +1,64 @@
+{
+  "name": "kiln-store",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "turbo run dev",
+    "start": "turbo run start",
+    "build": "turbo run build --concurrency=1",
+    "test": "vitest run --maxWorkers=2",
+    "typecheck": "turbo run typecheck --concurrency=2 && tsc --noEmit",
+    "lint": "eslint . --max-warnings=0",
+    "check": "pnpm format:check && pnpm lint && pnpm typecheck && pnpm test && pnpm build",
+    "reset": "node scripts/reset.mjs",
+    "storybook": "storybook dev -p 6006",
+    "build:storybook": "storybook build",
+    "test:e2e": "playwright test",
+    "format:check": "prettier --check .",
+    "format": "prettier --write .",
+    "prepare": "husky"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "5.9.3",
+    "@playwright/test": "^1.59.0",
+    "@axe-core/playwright": "^4.11",
+    "tsx": "^4.21",
+    "vitest": "^4.0",
+    "jsdom": "^27",
+    "@testing-library/react": "^16.3",
+    "@testing-library/jest-dom": "^6",
+    "turbo": "^2.7",
+    "prettier": "^3.7",
+    "eslint": "^9.39",
+    "eslint-config-next": "16.5.3",
+    "@tanstack/eslint-plugin-query": "^5",
+    "husky": "^9",
+    "lint-staged": "^16",
+    "@storybook/react-vite": "10.6.11",
+    "storybook": "10.6.11",
+    "vite": "^7.3",
+    "@vitejs/plugin-react": "^5",
+    "zod": "^4.3",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "@kiln/contracts": "workspace:*",
+    "@kiln/messages": "workspace:*",
+    "@kiln/ui": "workspace:*",
+    "@kiln/config": "workspace:*"
+  },
+  "packageManager": "pnpm@10.26.2",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "lint-staged": {
+    "*.{ts,tsx,mjs}": [
+      "prettier --write",
+      "eslint --max-warnings=0"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+node_modules/
+.next/
+.turbo/
+.husky/_/
+*.tsbuildinfo
+.env*
+!.env.example
+next-env.d.ts
+dist/
+coverage/
+storybook-static/
+test-results/
+playwright-report/
+*.log

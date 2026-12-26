@@ -1,0 +1,9 @@
+node_modules
+pnpm-lock.yaml
+**/.next
+**/next-env.d.ts
+**/.turbo
+.husky/_
+storybook-static
+test-results
+playwright-report

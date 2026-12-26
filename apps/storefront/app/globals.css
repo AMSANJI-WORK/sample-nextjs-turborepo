@@ -1,0 +1,257 @@
+@import "tailwindcss";
+@import "@kiln/ui/tokens.css";
+.hero {
+  display: grid;
+  grid-template-columns: 1.04fr 1fr;
+  align-items: stretch;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #f2e7d9;
+  margin-top: 30px;
+}
+.dark .hero {
+  background: #342c25;
+}
+.hero-copy {
+  align-self: center;
+  z-index: 1;
+  padding: clamp(20px, 4vw, 55px);
+}
+.hero-copy h1 {
+  max-width: 11ch;
+  margin-block: 14px 18px;
+  font-size: clamp(36px, 4.7vw, 72px);
+}
+.hero-copy p.muted {
+  max-width: 40ch;
+  font-size: clamp(14px, 1.25vw, 18px);
+}
+.poster {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  min-height: 290px;
+}
+.sun {
+  position: absolute;
+  background: #eba05b;
+  inset: auto 11% 1% auto;
+  width: 75%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  z-index: -1;
+}
+.horizon {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 21%;
+  background: linear-gradient(90deg, transparent, #bc86614d 35%, #b476504f);
+}
+.poster .tall,
+.poster .wide,
+.poster .short {
+  position: absolute;
+  height: auto;
+  aspect-ratio: 1;
+}
+.tall {
+  width: 63%;
+  bottom: 1%;
+  left: 18%;
+}
+.wide {
+  width: 46%;
+  bottom: -2%;
+  left: -1%;
+}
+.short {
+  width: 44%;
+  bottom: 2%;
+  right: 3%;
+}
+.collection {
+  margin-block: 38px 21px;
+}
+.products {
+  gap: 34px 22px;
+}
+.products article {
+  position: relative;
+}
+.products .art {
+  position: relative;
+  aspect-ratio: 1.22;
+}
+.products .art svg {
+  transition: transform 0.35s ease;
+}
+.products a:hover .vessel {
+  transform: translateY(-3%) scale(1.05);
+}
+.art-reel,
+.art-loop {
+  background: color-mix(in srgb, var(--tone) 75%, #9fb5bb);
+}
+.art-drop,
+.art-flare {
+  background: color-mix(in srgb, var(--tone) 72%, #dfbfa1);
+}
+.caption {
+  padding-top: 13px;
+  font-size: 17px;
+}
+.caption p {
+  font-size: 14px;
+  margin-top: 3px;
+}
+.quick.icon {
+  position: absolute;
+  top: 14px;
+  inset-inline-end: 14px;
+  background: var(--paper);
+  box-shadow: 0 2px 6px #0001;
+}
+.quick.icon:hover {
+  background: var(--ink);
+  color: var(--bg);
+}
+.badge {
+  position: absolute;
+  top: 15px;
+  inset-inline-start: 15px;
+  background: var(--bg);
+  border-radius: 24px;
+  padding: 5px 12px;
+  font-size: 12px;
+}
+.detail {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 8%;
+  align-items: center;
+}
+.detail .art {
+  aspect-ratio: 1.12;
+}
+.detail h1 {
+  margin-block: 14px 20px;
+}
+.detail h2 {
+  font-family: inherit;
+  font-weight: 500;
+  font-size: 24px;
+}
+.line {
+  border-top: 1px solid var(--stroke);
+  padding-top: 18px;
+}
+.description {
+  font-size: 17px;
+  margin: 26px 0;
+}
+.buy {
+  width: 100%;
+  margin-block: 28px 8px;
+  padding: 17px;
+}
+.cartline .art {
+  width: 78px;
+  aspect-ratio: 1;
+}
+@media (max-width: 720px) {
+  .hero {
+    margin-top: 42px;
+    grid-template-columns: 1fr;
+  }
+  .hero-copy {
+    padding: 25px 24px 0;
+  }
+  .hero-copy h1 {
+    font-size: clamp(36px, 8.5vw, 47px);
+    max-width: 17ch;
+    margin-block: 8px 10px;
+  }
+  .poster {
+    min-height: 0;
+    height: clamp(155px, 45vw, 225px);
+    width: min(100%, 400px);
+    margin: auto;
+  }
+  .sun {
+    bottom: -39%;
+    width: 63%;
+    right: 12%;
+  }
+  .poster .tall {
+    width: 51%;
+    left: 24%;
+    bottom: -5%;
+  }
+  .poster .wide {
+    width: 40%;
+    left: 5%;
+    bottom: -7%;
+  }
+  .poster .short {
+    width: 37%;
+    right: 5%;
+    bottom: -2%;
+  }
+  .products {
+    gap: 20px 12px;
+  }
+  .products .art {
+    aspect-ratio: 0.86;
+  }
+  .quick.icon {
+    width: 30px;
+    height: 30px;
+    top: 8px;
+    inset-inline-end: 8px;
+  }
+  .caption {
+    font-size: 13px;
+    padding-top: 8px;
+  }
+  .caption .row {
+    gap: 3px;
+    flex-wrap: wrap;
+  }
+  .caption h3 {
+    font-size: 14px;
+  }
+  .caption p {
+    font-size: 12px;
+  }
+  .badge {
+    top: 9px;
+    inset-inline-start: 8px;
+    font-size: 10px;
+    padding: 4px 8px;
+  }
+  .collection {
+    margin-block: 20px 12px;
+  }
+  .collection h2 {
+    font-size: 23px;
+  }
+  .detail {
+    display: block;
+  }
+  .detail .art {
+    margin-bottom: 20px;
+  }
+  .back {
+    margin-top: 10px;
+  }
+  .bag {
+    font-size: 0;
+    gap: 0;
+  }
+  .description {
+    font-size: 15px;
+    margin-block: 17px;
+  }
+}

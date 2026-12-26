@@ -1,0 +1,87 @@
+@import "tailwindcss";
+@import "@kiln/ui/tokens.css";
+main.wrap {
+  padding-top: 50px;
+}
+h1 {
+  font-size: clamp(38px, 4vw, 60px);
+  margin: 10px 0 18px;
+}
+.stats,
+.editor {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-block: 30px;
+}
+.stats div {
+  border-radius: var(--curve);
+  padding: 24px;
+  background: var(--tone);
+  font-size: 14px;
+  color: var(--sub);
+}
+.stats strong {
+  display: block;
+  color: var(--ink);
+  font-size: clamp(20px, 3vw, 34px);
+  font-weight: 500;
+  letter-spacing: -0.03em;
+}
+.filters {
+  margin: 34px 0 18px;
+}
+.search {
+  max-width: 48%;
+  width: 250px;
+}
+td .art {
+  width: 53px;
+  height: 53px;
+}
+.ok {
+  color: var(--green);
+}
+td a {
+  width: fit-content;
+}
+td a:hover {
+  text-decoration: underline;
+}
+.editor {
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 7%;
+  max-width: 920px;
+  margin: 20px auto;
+}
+.stock-form {
+  display: grid;
+  gap: 16px;
+  margin-block: 26px;
+}
+@media (max-width: 720px) {
+  .stats {
+    gap: 6px;
+  }
+  .stats div {
+    padding: 10px 6px;
+    font-size: 12px;
+  }
+  .stats strong {
+    font-size: 18px;
+  }
+  .editor {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+  .editor .art {
+    height: 240px;
+  }
+  td .art {
+    display: none;
+  }
+  td a svg {
+    display: none;
+  }
+}
